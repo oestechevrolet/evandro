@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-11-28T12:30:05.229Z",
- "totalUnidades": 41,
+ "atualizadoEm": "2026-11-30T21:20:21.627Z",
+ "totalUnidades": 45,
  "familias": [
   {
    "id": "onix",
@@ -43,6 +43,13 @@
    "tipo": "Picape",
    "sobre": "Picape média com motor 2.8 Turbo Diesel Duramax, tração 4x4 e robustez para o trabalho e para a estrada.",
    "site": "https://www.chevrolet.com.br/picapes/s10"
+  },
+  {
+   "id": "outros",
+   "nome": "Chevrolet",
+   "tipo": "",
+   "sobre": "",
+   "site": "https://www.chevrolet.com.br/"
   }
  ],
  "veiculos": [
@@ -89,7 +96,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Tangará da Serra"
+    "Em trânsito"
    ],
    "refs": [
     "126069"
@@ -122,7 +129,29 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-activ-preto-ouro-negro-3",
+   "id": "onix-onix-hatch-turbo-activ-prata-shark-3",
+   "familia": "onix",
+   "familiaNome": "Onix",
+   "modelo": "Onix Hatch Turbo Activ",
+   "cor": "Prata Shark",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Campo Novo do Parecis"
+   ],
+   "refs": [
+    "185353"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix/refresh/colorizer/trims/activ/exterior/pratashark/onix-activ-prata-shark-ext.001.png?imwidth=960",
+   "imgChave": "ONIX HATCH TURBO ACTIV|PRATA SHARK",
+   "imgExata": true
+  },
+  {
+   "id": "onix-onix-hatch-turbo-activ-preto-ouro-negro-4",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Activ",
@@ -133,7 +162,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Tangará da Serra"
+    "Em trânsito"
    ],
    "refs": [
     "186170"
@@ -144,7 +173,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-eco-azul-boreal-4",
+   "id": "onix-onix-hatch-turbo-eco-azul-boreal-5",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Eco",
@@ -166,7 +195,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-branco-summit-5",
+   "id": "onix-onix-hatch-turbo-premier-branco-summit-6",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -174,7 +203,7 @@
    "ano": "26/27",
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Acab Int(4h2) Jet Black / Tbd Accent",
+   "corInterna": "Jet Black e Cinza Adriático",
    "unidades": 1,
    "locais": [
     "Campo Novo do Parecis"
@@ -188,7 +217,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-prata-shark-6",
+   "id": "onix-onix-hatch-turbo-premier-prata-shark-7",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -196,7 +225,7 @@
    "ano": "26/27",
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Acab Int(4h2) Jet Black / Tbd Accent",
+   "corInterna": "Jet Black e Cinza Adriático",
    "unidades": 1,
    "locais": [
     "Barra do Garças"
@@ -210,7 +239,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-eco-vermelho-scarlet-7",
+   "id": "onixplus-onix-plus-turbo-eco-vermelho-scarlet-8",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Eco",
@@ -232,7 +261,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-premier-prata-shark-8",
+   "id": "onixplus-onix-plus-turbo-premier-prata-shark-9",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Premier",
@@ -240,12 +269,14 @@
    "ano": "26/27",
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Acab Int(4h2) Jet Black / Tbd Accent",
-   "unidades": 1,
+   "corInterna": "Jet Black e Cinza Adriático",
+   "unidades": 2,
    "locais": [
-    "Barra do Garças"
+    "Barra do Garças",
+    "Nova Mutum"
    ],
    "refs": [
+    "216854",
     "216851"
    ],
    "reservado": false,
@@ -254,7 +285,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-branco-summit-9",
+   "id": "tracker-tracker-at-branco-summit-10",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -263,19 +294,21 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 6,
+   "unidades": 7,
    "locais": [
     "Barra do Garças",
     "Nova Mutum",
+    "Tangará da Serra",
     "Em trânsito"
    ],
    "refs": [
     "125638",
     "136640",
-    "147154",
+    "137515",
     "147155",
-    "167603",
-    "163201"
+    "147154",
+    "163201",
+    "167603"
    ],
    "reservado": false,
    "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5X76DV_R8E/GAZ-0001.webp",
@@ -283,7 +316,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-cinza-ambar-10",
+   "id": "tracker-tracker-at-cinza-ambar-11",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -305,7 +338,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-preto-ouro-negro-11",
+   "id": "tracker-tracker-at-preto-ouro-negro-12",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -329,7 +362,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-12",
+   "id": "tracker-tracker-premier-cinza-ambar-13",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -337,7 +370,7 @@
    "ano": "26/27",
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
-   "corInterna": "Acab Int(4bn) Jet Black / Color1",
+   "corInterna": "Jet Black Bege Medium Dark Cocoa",
    "unidades": 1,
    "locais": [
     "Em trânsito"
@@ -351,7 +384,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-prata-shark-13",
+   "id": "tracker-tracker-premier-prata-shark-14",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -360,12 +393,11 @@
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
-   "unidades": 2,
+   "unidades": 1,
    "locais": [
     "Em trânsito"
    ],
    "refs": [
-    "109335",
     "109352"
    ],
    "reservado": false,
@@ -374,7 +406,29 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-branco-summit-14",
+   "id": "tracker-tracker-rs-branco-summit-15",
+   "familia": "tracker",
+   "familiaNome": "Tracker",
+   "modelo": "Tracker RS",
+   "cor": "Branco Summit",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.2 TURBO - 141CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Barra do Garças"
+   ],
+   "refs": [
+    "147492"
+   ],
+   "reservado": false,
+   "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5D76TV_RG0/GAZ-0001.webp",
+   "imgChave": "TRACKER RS|BRANCO SUMMIT",
+   "imgExata": true
+  },
+  {
+   "id": "sonic-sonic-premier-branco-summit-16",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -396,7 +450,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-cinza-urbano-15",
+   "id": "sonic-sonic-premier-cinza-urbano-17",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -420,7 +474,29 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-preto-ouro-negro-16",
+   "id": "sonic-sonic-premier-prata-shark-18",
+   "familia": "sonic",
+   "familiaNome": "Sonic",
+   "modelo": "Sonic Premier",
+   "cor": "Prata Shark",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black e Cinza Storm Sky",
+   "unidades": 1,
+   "locais": [
+    "Campo Novo do Parecis"
+   ],
+   "refs": [
+    "174962"
+   ],
+   "reservado": false,
+   "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EE58%2F1EE58__PR1%2FCV2_GR2_H2G_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
+   "imgChave": "SONIC PREMIER|PRATA SHARK",
+   "imgExata": true
+  },
+  {
+   "id": "sonic-sonic-premier-preto-ouro-negro-19",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -444,32 +520,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-rs-branco-summit-17",
-   "familia": "sonic",
-   "familiaNome": "Sonic",
-   "modelo": "Sonic RS",
-   "cor": "Branco Summit",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black Detalhes Em Vermelho",
-   "unidades": 3,
-   "locais": [
-    "Campo Novo do Parecis",
-    "Tangará da Serra"
-   ],
-   "refs": [
-    "173732",
-    "146441",
-    "193139"
-   ],
-   "reservado": false,
-   "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EF58%2F1EF58__1RS%2F94T_CV2_GAZ_H5H_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
-   "imgChave": "SONIC RS|BRANCO SUMMIT",
-   "imgExata": true
-  },
-  {
-   "id": "sonic-sonic-rs-cinza-urbano-18",
+   "id": "sonic-sonic-rs-cinza-urbano-20",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic RS",
@@ -491,7 +542,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-rs-vermelho-scarlet-19",
+   "id": "sonic-sonic-rs-vermelho-scarlet-21",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic RS",
@@ -513,29 +564,7 @@
    "imgExata": true
   },
   {
-   "id": "spark-spark-euv-azul-atlantico-20",
-   "familia": "spark",
-   "familiaNome": "Spark EUV",
-   "modelo": "Spark EUV",
-   "cor": "Azul Atlântico",
-   "ano": "26/27",
-   "combustivel": "Elétrico",
-   "motor": "ELÉTRICO 75KW (102CV)",
-   "corInterna": "Sandy Soul",
-   "unidades": 1,
-   "locais": [
-    "Tangará da Serra"
-   ],
-   "refs": [
-    "073071"
-   ],
-   "reservado": false,
-   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/electric/spark-euv/refresh/colorizer/trims/euv/exterior/azulatlantico/my27-spark-euv-eva1-g9h-ext.001.png?imwidth=960",
-   "imgChave": "SPARK EUV|AZUL ATLANTICO",
-   "imgExata": true
-  },
-  {
-   "id": "spark-spark-euv-branco-cupuacu-21",
+   "id": "spark-spark-euv-branco-cupuacu-22",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",
@@ -543,7 +572,7 @@
    "ano": "26/27",
    "combustivel": "Elétrico",
    "motor": "ELÉTRICO 75KW (102CV)",
-   "corInterna": "Acab Int(19i) Jet Black",
+   "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
     "Barra do Garças"
@@ -557,7 +586,7 @@
    "imgExata": true
   },
   {
-   "id": "spark-spark-euv-preto-rio-negro-22",
+   "id": "spark-spark-euv-preto-rio-negro-23",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",
@@ -581,7 +610,7 @@
    "imgExata": true
   },
   {
-   "id": "s10-s10-ltz-cd-4x4-branco-dunas-23",
+   "id": "s10-s10-ltz-cd-4x4-branco-dunas-24",
    "familia": "s10",
    "familiaNome": "S10",
    "modelo": "S10 LTZ CD 4X4",
@@ -601,6 +630,73 @@
    "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/pickups-and-trucks/2026-s10/mov/colorizer-360/trims/ltz/exterior/branco-dunas/v2-ltz-branco-dunas-ext.001.png?imwidth=960",
    "imgChave": "S10 LTZ CD 4X4|BRANCO DUNAS",
    "imgExata": true
+  },
+  {
+   "id": "s10-s10-ltz-cd-4x4-cinza-topazio-25",
+   "familia": "s10",
+   "familiaNome": "S10",
+   "modelo": "S10 LTZ CD 4X4",
+   "cor": "Cinza Topázio",
+   "ano": "26/27",
+   "combustivel": "Diesel",
+   "motor": "2.8L DURAMAX 207CV",
+   "corInterna": "Jet Black Dark Ash Gray",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "418956"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/pickups-and-trucks/2026-s10/mov/colorizer-360/trims/ltz/exterior/cinza-topazio/v2-ltz-cinzatopazio-ext.001.png?imwidth=960",
+   "imgChave": "S10 LTZ CD 4X4|CINZA TOPAZIO",
+   "imgExata": true
+  },
+  {
+   "id": "s10-s10-ltz-cd-4x4-prata-shark-26",
+   "familia": "s10",
+   "familiaNome": "S10",
+   "modelo": "S10 LTZ CD 4X4",
+   "cor": "Prata Shark",
+   "ano": "26/27",
+   "combustivel": "Diesel",
+   "motor": "2.8L DURAMAX 207CV",
+   "corInterna": "Jet Black Dark Ash Gray",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "437611"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/pickups-and-trucks/2026-s10/mov/colorizer-360/trims/ltz/exterior/prata-shark/v2-ltz-prata-ext.001.png?imwidth=960",
+   "imgChave": "S10 LTZ CD 4X4|PRATA SHARK",
+   "imgExata": true
+  },
+  {
+   "id": "outros-captiva-premier-phev-branco-lencois-27",
+   "familia": "outros",
+   "familiaNome": "Chevrolet",
+   "modelo": "Captiva Premier Phev",
+   "cor": "Branco Lençóis",
+   "ano": "26/27",
+   "combustivel": "Híbrido",
+   "motor": "1.5L HÍBRIDO 167 kW (",
+   "corInterna": "Jet Black",
+   "unidades": 2,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "078195",
+    "078263"
+   ],
+   "reservado": false,
+   "img": "",
+   "imgChave": "CAPTIVA PREMIER PHEV|BRANCO LENCOIS",
+   "imgExata": false
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-11-30T21:20:21.627Z",
- "totalUnidades": 45,
+ "atualizadoEm": "2026-12-02T13:42:30.835Z",
+ "totalUnidades": 47,
  "familias": [
   {
    "id": "onix",
@@ -72,11 +72,11 @@
     "Em trânsito"
    ],
    "refs": [
-    "133223",
     "133305",
+    "133223",
     "164462",
-    "186547",
     "186543",
+    "186547",
     "203608"
    ],
    "reservado": false,
@@ -96,7 +96,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Barra do Garças"
    ],
    "refs": [
     "126069"
@@ -162,7 +162,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Barra do Garças"
    ],
    "refs": [
     "186170"
@@ -270,13 +270,11 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black e Cinza Adriático",
-   "unidades": 2,
+   "unidades": 1,
    "locais": [
-    "Barra do Garças",
-    "Nova Mutum"
+    "Barra do Garças"
    ],
    "refs": [
-    "216854",
     "216851"
    ],
    "reservado": false,
@@ -294,7 +292,7 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 7,
+   "unidades": 8,
    "locais": [
     "Barra do Garças",
     "Nova Mutum",
@@ -307,6 +305,7 @@
     "137515",
     "147155",
     "147154",
+    "156493",
     "163201",
     "167603"
    ],
@@ -347,14 +346,16 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 2,
+   "unidades": 3,
    "locais": [
     "Nova Mutum",
-    "Tangará da Serra"
+    "Tangará da Serra",
+    "Em trânsito"
    ],
    "refs": [
     "137298",
-    "149641"
+    "149641",
+    "172564"
    ],
    "reservado": false,
    "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5X76DV_R8E/GB8-0001.webp",
@@ -362,7 +363,29 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-13",
+   "id": "tracker-tracker-at-vermelho-scarlet-13",
+   "familia": "tracker",
+   "familiaNome": "Tracker",
+   "modelo": "Tracker AT",
+   "cor": "Vermelho Scarlet",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "172027"
+   ],
+   "reservado": false,
+   "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5X76DV_R8E/GFP-0001.webp",
+   "imgChave": "TRACKER AT|VERMELHO SCARLET",
+   "imgExata": true
+  },
+  {
+   "id": "tracker-tracker-premier-cinza-ambar-14",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -371,11 +394,12 @@
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
-   "unidades": 1,
+   "unidades": 2,
    "locais": [
     "Em trânsito"
    ],
    "refs": [
+    "109408",
     "109409"
    ],
    "reservado": false,
@@ -384,7 +408,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-prata-shark-14",
+   "id": "tracker-tracker-premier-prata-shark-15",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -403,28 +427,6 @@
    "reservado": false,
    "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5Y76TV_R8I/GR2-0001.webp",
    "imgChave": "TRACKER PREMIER|PRATA SHARK",
-   "imgExata": true
-  },
-  {
-   "id": "tracker-tracker-rs-branco-summit-15",
-   "familia": "tracker",
-   "familiaNome": "Tracker",
-   "modelo": "Tracker RS",
-   "cor": "Branco Summit",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.2 TURBO - 141CV",
-   "corInterna": "Jet Black",
-   "unidades": 1,
-   "locais": [
-    "Barra do Garças"
-   ],
-   "refs": [
-    "147492"
-   ],
-   "reservado": false,
-   "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5D76TV_RG0/GAZ-0001.webp",
-   "imgChave": "TRACKER RS|BRANCO SUMMIT",
    "imgExata": true
   },
   {
@@ -573,11 +575,13 @@
    "combustivel": "Elétrico",
    "motor": "ELÉTRICO 75KW (102CV)",
    "corInterna": "Jet Black",
-   "unidades": 1,
+   "unidades": 2,
    "locais": [
-    "Barra do Garças"
+    "Barra do Garças",
+    "Campo Novo do Parecis"
    ],
    "refs": [
+    "073109",
     "073830"
    ],
    "reservado": false,
@@ -685,12 +689,11 @@
    "combustivel": "Híbrido",
    "motor": "1.5L HÍBRIDO 167 kW (",
    "corInterna": "Jet Black",
-   "unidades": 2,
+   "unidades": 1,
    "locais": [
     "Em trânsito"
    ],
    "refs": [
-    "078195",
     "078263"
    ],
    "reservado": false,

@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-07T12:18:57.721Z",
- "totalUnidades": 44,
+ "atualizadoEm": "2026-12-09T12:44:15.372Z",
+ "totalUnidades": 35,
  "familias": [
   {
    "id": "onix",
@@ -93,16 +93,14 @@
    "combustivel": "Flex",
    "motor": "1.0L ASPIRADO 82CV",
    "corInterna": "Jet Black",
-   "unidades": 4,
+   "unidades": 3,
    "locais": [
     "Barra do Garças",
     "Campo Novo do Parecis",
-    "Nova Mutum",
-    "Em trânsito"
+    "Nova Mutum"
    ],
    "refs": [
     "133223",
-    "186547",
     "186543",
     "203608"
    ],
@@ -279,7 +277,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
     "172283"
@@ -299,7 +297,7 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 9,
+   "unidades": 8,
    "locais": [
     "Barra do Garças",
     "Campo Novo do Parecis",
@@ -308,7 +306,6 @@
     "Em trânsito"
    ],
    "refs": [
-    "125638",
     "136640",
     "137515",
     "147154",
@@ -324,29 +321,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-prata-shark-12",
-   "familia": "tracker",
-   "familiaNome": "Tracker",
-   "modelo": "Tracker AT",
-   "cor": "Prata Shark",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black",
-   "unidades": 1,
-   "locais": [
-    "Em trânsito"
-   ],
-   "refs": [
-    "173109"
-   ],
-   "reservado": false,
-   "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5X76DV_R8E/GR2-0001.webp",
-   "imgChave": "TRACKER AT|PRATA SHARK",
-   "imgExata": true
-  },
-  {
-   "id": "tracker-tracker-at-preto-ouro-negro-13",
+   "id": "tracker-tracker-at-preto-ouro-negro-12",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -355,13 +330,11 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 3,
+   "unidades": 2,
    "locais": [
-    "Nova Mutum",
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
-    "149641",
     "172564",
     "172566"
    ],
@@ -371,7 +344,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-vermelho-scarlet-14",
+   "id": "tracker-tracker-at-vermelho-scarlet-13",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -382,7 +355,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
     "172027"
@@ -393,7 +366,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-15",
+   "id": "tracker-tracker-premier-cinza-ambar-14",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -404,8 +377,7 @@
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
    "unidades": 2,
    "locais": [
-    "Tangará da Serra",
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
     "109408",
@@ -417,7 +389,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-prata-shark-16",
+   "id": "tracker-tracker-premier-prata-shark-15",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -428,7 +400,7 @@
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Campo Novo do Parecis"
    ],
    "refs": [
     "109352"
@@ -439,7 +411,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-rs-branco-summit-17",
+   "id": "tracker-tracker-rs-branco-summit-16",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker RS",
@@ -461,29 +433,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-branco-summit-18",
-   "familia": "sonic",
-   "familiaNome": "Sonic",
-   "modelo": "Sonic Premier",
-   "cor": "Branco Summit",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black e Cinza Storm Sky",
-   "unidades": 1,
-   "locais": [
-    "Barra do Garças"
-   ],
-   "refs": [
-    "188006"
-   ],
-   "reservado": false,
-   "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EE58%2F1EE58__PR1%2FCV2_GAZ_H2G_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
-   "imgChave": "SONIC PREMIER|BRANCO SUMMIT",
-   "imgExata": true
-  },
-  {
-   "id": "sonic-sonic-premier-cinza-urbano-19",
+   "id": "sonic-sonic-premier-cinza-urbano-17",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -491,14 +441,12 @@
    "ano": "26/27",
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black",
-   "unidades": 2,
+   "corInterna": "Jet Black e Cinza Storm Sky",
+   "unidades": 1,
    "locais": [
-    "Barra do Garças",
     "Nova Mutum"
    ],
    "refs": [
-    "162736",
     "173524"
    ],
    "reservado": false,
@@ -507,7 +455,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-preto-ouro-negro-20",
+   "id": "sonic-sonic-premier-preto-ouro-negro-18",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -516,14 +464,12 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 2,
+   "unidades": 1,
    "locais": [
-    "Nova Mutum",
-    "Tangará da Serra"
+    "Nova Mutum"
    ],
    "refs": [
-    "139890",
-    "175773"
+    "139890"
    ],
    "reservado": false,
    "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EE58%2F1EE58__PR1%2FCV2_GB8_H2G_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
@@ -531,7 +477,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-rs-branco-summit-21",
+   "id": "sonic-sonic-rs-branco-summit-19",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic RS",
@@ -555,31 +501,7 @@
    "imgExata": true
   },
   {
-   "id": "spark-spark-euv-branco-cupuacu-22",
-   "familia": "spark",
-   "familiaNome": "Spark EUV",
-   "modelo": "Spark EUV",
-   "cor": "Branco Cupuaçu",
-   "ano": "26/27",
-   "combustivel": "Elétrico",
-   "motor": "ELÉTRICO 75KW (102CV)",
-   "corInterna": "Jet Black",
-   "unidades": 2,
-   "locais": [
-    "Barra do Garças",
-    "Campo Novo do Parecis"
-   ],
-   "refs": [
-    "073109",
-    "073830"
-   ],
-   "reservado": false,
-   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/electric/spark-euv/refresh/colorizer/trims/euv/exterior/brancocupuacu/my27-spark-euv-eva1-04u-ext.001.png?imwidth=960",
-   "imgChave": "SPARK EUV|BRANCO CUPUACU",
-   "imgExata": true
-  },
-  {
-   "id": "spark-spark-euv-preto-rio-negro-23",
+   "id": "spark-spark-euv-preto-rio-negro-20",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",

@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-09T12:44:15.372Z",
- "totalUnidades": 35,
+ "atualizadoEm": "2026-12-10T11:44:22.776Z",
+ "totalUnidades": 32,
  "familias": [
   {
    "id": "onix",
@@ -154,29 +154,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-activ-preto-ouro-negro-5",
-   "familia": "onix",
-   "familiaNome": "Onix",
-   "modelo": "Onix Hatch Turbo Activ",
-   "cor": "Preto Ouro Negro",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black",
-   "unidades": 1,
-   "locais": [
-    "Barra do Garças"
-   ],
-   "refs": [
-    "186170"
-   ],
-   "reservado": false,
-   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix/refresh/colorizer/trims/activ/exterior/pretoouronegro/onix-activ-preto-ouro-negro-ext.001.png?imwidth=960",
-   "imgChave": "ONIX HATCH TURBO ACTIV|PRETO OURO NEGRO",
-   "imgExata": true
-  },
-  {
-   "id": "onix-onix-hatch-turbo-eco-azul-boreal-6",
+   "id": "onix-onix-hatch-turbo-eco-azul-boreal-5",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Eco",
@@ -198,7 +176,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-branco-summit-7",
+   "id": "onix-onix-hatch-turbo-premier-branco-summit-6",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -220,7 +198,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-prata-shark-8",
+   "id": "onix-onix-hatch-turbo-premier-prata-shark-7",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -242,7 +220,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-premier-prata-shark-9",
+   "id": "onixplus-onix-plus-turbo-premier-prata-shark-8",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Premier",
@@ -266,7 +244,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-azul-boreal-10",
+   "id": "tracker-tracker-at-azul-boreal-9",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -288,7 +266,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-branco-summit-11",
+   "id": "tracker-tracker-at-branco-summit-10",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -308,11 +286,11 @@
    "refs": [
     "136640",
     "137515",
-    "147154",
     "147155",
+    "147154",
     "156493",
-    "167603",
     "163201",
+    "167603",
     "173101"
    ],
    "reservado": false,
@@ -321,7 +299,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-preto-ouro-negro-12",
+   "id": "tracker-tracker-at-preto-ouro-negro-11",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -344,7 +322,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-vermelho-scarlet-13",
+   "id": "tracker-tracker-at-vermelho-scarlet-12",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -366,7 +344,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-14",
+   "id": "tracker-tracker-premier-cinza-ambar-13",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -389,7 +367,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-prata-shark-15",
+   "id": "tracker-tracker-premier-prata-shark-14",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -411,7 +389,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-rs-branco-summit-16",
+   "id": "tracker-tracker-rs-branco-summit-15",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker RS",
@@ -433,7 +411,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-cinza-urbano-17",
+   "id": "sonic-sonic-premier-cinza-urbano-16",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -455,7 +433,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-preto-ouro-negro-18",
+   "id": "sonic-sonic-premier-preto-ouro-negro-17",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -477,31 +455,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-rs-branco-summit-19",
-   "familia": "sonic",
-   "familiaNome": "Sonic",
-   "modelo": "Sonic RS",
-   "cor": "Branco Summit",
-   "ano": "26/27",
-   "combustivel": "Flex",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black Detalhes Em Vermelho",
-   "unidades": 2,
-   "locais": [
-    "Barra do Garças",
-    "Tangará da Serra"
-   ],
-   "refs": [
-    "173732",
-    "146441"
-   ],
-   "reservado": false,
-   "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EF58%2F1EF58__1RS%2F94T_CV2_GAZ_H5H_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
-   "imgChave": "SONIC RS|BRANCO SUMMIT",
-   "imgExata": true
-  },
-  {
-   "id": "spark-spark-euv-preto-rio-negro-20",
+   "id": "spark-spark-euv-preto-rio-negro-18",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",
@@ -513,7 +467,7 @@
    "unidades": 2,
    "locais": [
     "Nova Mutum",
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
     "074020",

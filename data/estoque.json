@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-16T19:59:33.984Z",
- "totalUnidades": 25,
+ "atualizadoEm": "2026-12-17T13:36:51.104Z",
+ "totalUnidades": 30,
  "familias": [
   {
    "id": "onix",
@@ -36,6 +36,13 @@
    "tipo": "SUV 100% elétrico",
    "sobre": "SUV 100% elétrico, silencioso e com custo de rodagem baixíssimo. Carrega em casa ou em eletropostos.",
    "site": "https://www.chevrolet.com.br/eletrico/spark-euv"
+  },
+  {
+   "id": "outros",
+   "nome": "Chevrolet",
+   "tipo": "",
+   "sobre": "",
+   "site": "https://www.chevrolet.com.br/"
   }
  ],
  "veiculos": [
@@ -62,7 +69,29 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-mt-prata-shark-1",
+   "id": "onix-onix-hatch-mt-branco-summit-1",
+   "familia": "onix",
+   "familiaNome": "Onix",
+   "modelo": "Onix Hatch MT",
+   "cor": "Branco Summit",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L ASPIRADO 82CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Barra do Garças"
+   ],
+   "refs": [
+    "243196"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix/refresh/colorizer/trims/mt/exterior/brancosummit/onix-10-mt-branco-summit-ext.001.png?imwidth=960",
+   "imgChave": "ONIX HATCH MT|BRANCO SUMMIT",
+   "imgExata": true
+  },
+  {
+   "id": "onix-onix-hatch-mt-prata-shark-2",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch MT",
@@ -84,7 +113,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-mt-preto-ouro-negro-2",
+   "id": "onix-onix-hatch-mt-preto-ouro-negro-3",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch MT",
@@ -93,16 +122,14 @@
    "combustivel": "Flex",
    "motor": "1.0L ASPIRADO 82CV",
    "corInterna": "Jet Black",
-   "unidades": 4,
+   "unidades": 3,
    "locais": [
     "Barra do Garças",
     "Campo Novo do Parecis",
-    "Nova Mutum",
     "Em trânsito"
    ],
    "refs": [
     "133223",
-    "186543",
     "203608",
     "198153"
    ],
@@ -112,7 +139,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-mt-vermelho-scarlet-3",
+   "id": "onix-onix-hatch-mt-vermelho-scarlet-4",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch MT",
@@ -134,7 +161,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-mt-pro-prata-shark-4",
+   "id": "onix-onix-hatch-mt-pro-prata-shark-5",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch MT Pro",
@@ -156,7 +183,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-activ-branco-summit-5",
+   "id": "onix-onix-hatch-turbo-activ-branco-summit-6",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Activ",
@@ -178,7 +205,51 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-branco-summit-6",
+   "id": "onix-onix-hatch-turbo-activ-preto-ouro-negro-7",
+   "familia": "onix",
+   "familiaNome": "Onix",
+   "modelo": "Onix Hatch Turbo Activ",
+   "cor": "Preto Ouro Negro",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Barra do Garças"
+   ],
+   "refs": [
+    "186170"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix/refresh/colorizer/trims/activ/exterior/pretoouronegro/onix-activ-preto-ouro-negro-ext.001.png?imwidth=960",
+   "imgChave": "ONIX HATCH TURBO ACTIV|PRETO OURO NEGRO",
+   "imgExata": true
+  },
+  {
+   "id": "onix-onix-hatch-turbo-eco-azul-boreal-8",
+   "familia": "onix",
+   "familiaNome": "Onix",
+   "modelo": "Onix Hatch Turbo Eco",
+   "cor": "Azul Boreal",
+   "ano": "26/27",
+   "combustivel": "Etanol",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Nova Mutum"
+   ],
+   "refs": [
+    "170504"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix/refresh/colorizer/trims/lt-turbo/exterior/azulboreal/onix-turbo-at-azul-boreal-ext.001.png?imwidth=960",
+   "imgChave": "ONIX HATCH TURBO ECO|AZUL BOREAL",
+   "imgExata": true
+  },
+  {
+   "id": "onix-onix-hatch-turbo-premier-branco-summit-9",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -200,7 +271,7 @@
    "imgExata": true
   },
   {
-   "id": "onix-onix-hatch-turbo-premier-prata-shark-7",
+   "id": "onix-onix-hatch-turbo-premier-prata-shark-10",
    "familia": "onix",
    "familiaNome": "Onix",
    "modelo": "Onix Hatch Turbo Premier",
@@ -222,7 +293,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-eco-prata-shark-8",
+   "id": "onixplus-onix-plus-turbo-eco-prata-shark-11",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Eco",
@@ -244,7 +315,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-eco-vermelho-scarlet-9",
+   "id": "onixplus-onix-plus-turbo-eco-vermelho-scarlet-12",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Eco",
@@ -266,7 +337,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-premier-prata-shark-10",
+   "id": "onixplus-onix-plus-turbo-premier-prata-shark-13",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Premier",
@@ -288,7 +359,29 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-branco-summit-11",
+   "id": "tracker-tracker-at-azul-boreal-14",
+   "familia": "tracker",
+   "familiaNome": "Tracker",
+   "modelo": "Tracker AT",
+   "cor": "Azul Boreal",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Tangará da Serra"
+   ],
+   "refs": [
+    "172283"
+   ],
+   "reservado": false,
+   "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5X76DV_R8E/GR9-0001.webp",
+   "imgChave": "TRACKER AT|AZUL BOREAL",
+   "imgExata": true
+  },
+  {
+   "id": "tracker-tracker-at-branco-summit-15",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -315,7 +408,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-preto-ouro-negro-12",
+   "id": "tracker-tracker-at-preto-ouro-negro-16",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -339,7 +432,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-13",
+   "id": "tracker-tracker-premier-cinza-ambar-17",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -348,12 +441,16 @@
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
-   "unidades": 1,
+   "unidades": 3,
    "locais": [
-    "Campo Novo do Parecis"
+    "Campo Novo do Parecis",
+    "Tangará da Serra",
+    "Em trânsito"
    ],
    "refs": [
-    "109409"
+    "109408",
+    "109409",
+    "160063"
    ],
    "reservado": false,
    "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5Y76TV_R8I/GEK-0001.webp",
@@ -361,7 +458,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-rs-branco-summit-14",
+   "id": "tracker-tracker-rs-branco-summit-18",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker RS",
@@ -383,7 +480,7 @@
    "imgExata": true
   },
   {
-   "id": "sonic-sonic-premier-preto-ouro-negro-15",
+   "id": "sonic-sonic-premier-preto-ouro-negro-19",
    "familia": "sonic",
    "familiaNome": "Sonic",
    "modelo": "Sonic Premier",
@@ -405,7 +502,7 @@
    "imgExata": true
   },
   {
-   "id": "spark-spark-euv-preto-rio-negro-16",
+   "id": "spark-spark-euv-preto-rio-negro-20",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",
@@ -414,19 +511,39 @@
    "combustivel": "Elétrico",
    "motor": "ELÉTRICO 75KW (102CV)",
    "corInterna": "Sandy Soul",
-   "unidades": 2,
+   "unidades": 1,
    "locais": [
-    "Nova Mutum",
-    "Tangará da Serra"
+    "Nova Mutum"
    ],
    "refs": [
-    "074020",
-    "073529"
+    "074020"
    ],
    "reservado": false,
    "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/electric/spark-euv/refresh/colorizer/trims/euv/exterior/pretorionegro/my27-spark-euv-eva1-82u-ext.001.png?imwidth=960",
    "imgChave": "SPARK EUV|PRETO RIO NEGRO",
    "imgExata": true
+  },
+  {
+   "id": "outros-captiva-premier-phev-azul-buzios-21",
+   "familia": "outros",
+   "familiaNome": "Chevrolet",
+   "modelo": "Captiva Premier Phev",
+   "cor": "Azul Búzios",
+   "ano": "26/27",
+   "combustivel": "Híbrido",
+   "motor": "1.5L HÍBRIDO 167 kW (",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "078039"
+   ],
+   "reservado": false,
+   "img": "",
+   "imgChave": "CAPTIVA PREMIER PHEV|AZUL BUZIOS",
+   "imgExata": false
   }
  ]
 }

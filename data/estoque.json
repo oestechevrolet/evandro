@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-17T13:36:51.104Z",
- "totalUnidades": 30,
+ "atualizadoEm": "2026-12-18T19:55:41.703Z",
+ "totalUnidades": 28,
  "familias": [
   {
    "id": "onix",
@@ -390,15 +390,13 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black",
-   "unidades": 4,
+   "unidades": 3,
    "locais": [
-    "Barra do Garças",
     "Nova Mutum",
     "Em trânsito"
    ],
    "refs": [
     "125638",
-    "147155",
     "163201",
     "173101"
    ],
@@ -441,15 +439,11 @@
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
-   "unidades": 3,
+   "unidades": 1,
    "locais": [
-    "Campo Novo do Parecis",
-    "Tangará da Serra",
-    "Em trânsito"
+    "Barra do Garças"
    ],
    "refs": [
-    "109408",
-    "109409",
     "160063"
    ],
    "reservado": false,
@@ -502,7 +496,29 @@
    "imgExata": true
   },
   {
-   "id": "spark-spark-euv-preto-rio-negro-20",
+   "id": "spark-spark-euv-branco-cupuacu-20",
+   "familia": "spark",
+   "familiaNome": "Spark EUV",
+   "modelo": "Spark EUV",
+   "cor": "Branco Cupuaçu",
+   "ano": "26/27",
+   "combustivel": "Elétrico",
+   "motor": "ELÉTRICO 75KW (102CV)",
+   "corInterna": "Jet Black",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "076552"
+   ],
+   "reservado": false,
+   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/electric/spark-euv/refresh/colorizer/trims/euv/exterior/brancocupuacu/my27-spark-euv-eva1-04u-ext.001.png?imwidth=960",
+   "imgChave": "SPARK EUV|BRANCO CUPUACU",
+   "imgExata": true
+  },
+  {
+   "id": "spark-spark-euv-preto-rio-negro-21",
    "familia": "spark",
    "familiaNome": "Spark EUV",
    "modelo": "Spark EUV",
@@ -524,7 +540,7 @@
    "imgExata": true
   },
   {
-   "id": "outros-captiva-premier-phev-azul-buzios-21",
+   "id": "outros-captiva-premier-phev-azul-buzios-22",
    "familia": "outros",
    "familiaNome": "Chevrolet",
    "modelo": "Captiva Premier Phev",

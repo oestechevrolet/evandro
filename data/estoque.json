@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-12-18T19:55:41.703Z",
- "totalUnidades": 28,
+ "atualizadoEm": "2026-12-21T11:40:24.602Z",
+ "totalUnidades": 31,
  "familias": [
   {
    "id": "onix",
@@ -122,14 +122,16 @@
    "combustivel": "Flex",
    "motor": "1.0L ASPIRADO 82CV",
    "corInterna": "Jet Black",
-   "unidades": 3,
+   "unidades": 4,
    "locais": [
     "Barra do Garças",
     "Campo Novo do Parecis",
+    "Nova Mutum",
     "Em trânsito"
    ],
    "refs": [
     "133223",
+    "133305",
     "203608",
     "198153"
    ],
@@ -172,7 +174,7 @@
    "corInterna": "Jet Black",
    "unidades": 1,
    "locais": [
-    "Em trânsito"
+    "Tangará da Serra"
    ],
    "refs": [
     "247543"
@@ -315,29 +317,7 @@
    "imgExata": true
   },
   {
-   "id": "onixplus-onix-plus-turbo-eco-vermelho-scarlet-12",
-   "familia": "onixplus",
-   "familiaNome": "Onix Plus",
-   "modelo": "Onix Plus Turbo Eco",
-   "cor": "Vermelho Scarlet",
-   "ano": "26/27",
-   "combustivel": "Etanol",
-   "motor": "1.0L TURBO 115 CV",
-   "corInterna": "Jet Black",
-   "unidades": 1,
-   "locais": [
-    "Barra do Garças"
-   ],
-   "refs": [
-    "118453"
-   ],
-   "reservado": false,
-   "img": "https://www.chevrolet.com.br/content/dam/chevrolet/south-america/brazil/portuguese/index/visid/cars/onix-plus/refresh/colorizer/trims/at/exterior/vermelhoscarlet/onix-plus-at-vermelho-scarlet-ext.001.png?imwidth=960",
-   "imgChave": "ONIX PLUS TURBO ECO|VERMELHO SCARLET",
-   "imgExata": true
-  },
-  {
-   "id": "onixplus-onix-plus-turbo-premier-prata-shark-13",
+   "id": "onixplus-onix-plus-turbo-premier-prata-shark-12",
    "familia": "onixplus",
    "familiaNome": "Onix Plus",
    "modelo": "Onix Plus Turbo Premier",
@@ -346,11 +326,13 @@
    "combustivel": "Flex",
    "motor": "1.0L TURBO 115 CV",
    "corInterna": "Jet Black e Cinza Adriático",
-   "unidades": 1,
+   "unidades": 2,
    "locais": [
-    "Barra do Garças"
+    "Barra do Garças",
+    "Nova Mutum"
    ],
    "refs": [
+    "216854",
     "216851"
    ],
    "reservado": false,
@@ -359,7 +341,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-azul-boreal-14",
+   "id": "tracker-tracker-at-azul-boreal-13",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -381,7 +363,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-branco-summit-15",
+   "id": "tracker-tracker-at-branco-summit-14",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -406,7 +388,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-at-preto-ouro-negro-16",
+   "id": "tracker-tracker-at-preto-ouro-negro-15",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker AT",
@@ -430,7 +412,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-premier-cinza-ambar-17",
+   "id": "tracker-tracker-premier-cinza-ambar-16",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker Premier",
@@ -439,11 +421,13 @@
    "combustivel": "Flex",
    "motor": "1.2 TURBO - 141CV",
    "corInterna": "Jet Black Bege Medium Dark Cocoa",
-   "unidades": 1,
+   "unidades": 2,
    "locais": [
-    "Barra do Garças"
+    "Barra do Garças",
+    "Tangará da Serra"
    ],
    "refs": [
+    "109408",
     "160063"
    ],
    "reservado": false,
@@ -452,7 +436,7 @@
    "imgExata": true
   },
   {
-   "id": "tracker-tracker-rs-branco-summit-18",
+   "id": "tracker-tracker-rs-branco-summit-17",
    "familia": "tracker",
    "familiaNome": "Tracker",
    "modelo": "Tracker RS",
@@ -471,6 +455,28 @@
    "reservado": false,
    "img": "https://vedo.ext.gm.com/asset-gateway/f9e8695d-bae7-4c79-b6a6-261e1e40267c/optimized/2d/main-camera/5D76TV_RG0/GAZ-0001.webp",
    "imgChave": "TRACKER RS|BRANCO SUMMIT",
+   "imgExata": true
+  },
+  {
+   "id": "sonic-sonic-premier-prata-shark-18",
+   "familia": "sonic",
+   "familiaNome": "Sonic",
+   "modelo": "Sonic Premier",
+   "cor": "Prata Shark",
+   "ano": "26/27",
+   "combustivel": "Flex",
+   "motor": "1.0L TURBO 115 CV",
+   "corInterna": "Jet Black e Cinza Storm Sky",
+   "unidades": 1,
+   "locais": [
+    "Em trânsito"
+   ],
+   "refs": [
+    "243404"
+   ],
+   "reservado": false,
+   "img": "https://cgi.chevrolet.com/mmgprod-us/dynres/prove/image.gen?country=BR&std=true&v=deg01&i=2027%2F1EE58%2F1EE58__PR1%2FCV2_GR2_H2G_MDV_V8Bgmds2.jpg&transparentBackgroundPng=true",
+   "imgChave": "SONIC PREMIER|PRATA SHARK",
    "imgExata": true
   },
   {
